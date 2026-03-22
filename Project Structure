@@ -1,0 +1,24 @@
+ai-code-assistant/
+│
+├── app/
+│   ├── main.py
+│   ├── api/
+│   │   └── routes.py
+│   ├── services/
+│   │   ├── openai_service.py
+│   │   ├── analysis_service.py
+│   │   └── cache_service.py
+│   ├── models/
+│   │   └── request_models.py
+│   ├── core/
+│   │   ├── config.py
+│   │   └── logger.py
+│   └── utils/
+│       └── file_parser.py
+│
+├── tests/
+│   └── test_api.py
+│
+├── requirements.txt
+├── README.md
+└── .env
